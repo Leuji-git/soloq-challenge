@@ -1,0 +1,15 @@
+[
+{"cle":"aveugle","nom":"L'Aveugle","sous":"la plus mauvaise vision moyenne","camp":"nul","icone":"🌑","ordre":3},
+{"cle":"bourreau","nom":"Le Bourreau","sous":"le plus d'éliminations","camp":"bon","icone":"⚔️","ordre":9},
+{"cle":"charnier","nom":"Le Charnier","sous":"le plus de morts sur tout le challenge","camp":"nul","icone":"💀","ordre":1},
+{"cle":"chute","nom":"La Chute Libre","sous":"la pire journée en LP","camp":"nul","icone":"📉","ordre":4},
+{"cle":"dompteur","nom":"Le Dompteur","sous":"le plus de dragons et de barons","camp":"bon","icone":"🐲","ordre":13},
+{"cle":"don_de_soi","nom":"Le Don de Soi","sous":"le plus de morts par partie","camp":"nul","icone":"🪦","ordre":2},
+{"cle":"faille","nom":"Le Temps Perdu","sous":"le plus d'heures laissées sur la Faille","camp":"nul","icone":"⏳","ordre":7},
+{"cle":"glacon","nom":"Le Glaçon","sous":"la plus longue série de défaites","camp":"nul","icone":"🧊","ordre":5},
+{"cle":"increvable","nom":"L'Increvable","sous":"le moins de morts par partie","camp":"bon","icone":"🛡️","ordre":10},
+{"cle":"invaincu","nom":"L'Invaincu","sous":"la plus longue série de victoires","camp":"bon","icone":"🔥","ordre":11},
+{"cle":"monarque","nom":"Le Monarque","sous":"le plus de LP nets","camp":"bon","icone":"👑","ordre":8},
+{"cle":"oeil","nom":"L'Œil","sous":"la meilleure vision moyenne","camp":"bon","icone":"👁️","ordre":12},
+{"cle":"sisyphe","nom":"Le Sisyphe","sous":"le plus de parties pour le moins de LP","camp":"nul","icone":"🪨","ordre":6}
+]

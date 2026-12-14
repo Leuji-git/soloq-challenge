@@ -426,3 +426,18 @@ Puis <http://localhost:3000>.
 >
 > Ouvrir `index.html` par double-clic ne fonctionne pas : `app.js` est un module
 > ES, bloqué par les navigateurs en `file://`. Il faut passer par un serveur.
+
+## La sauvegarde et le mode archive
+
+Le challenge est fini. Ses données sont dans le dépôt, sous deux formes :
+
+- `sauvegarde/` — chaque table de la base, en entier, un fichier JSON par table. Le détail est dans `sauvegarde/LISEZMOI.txt`.
+- `archive.json` — ce que le site affiche. Tant que ce fichier est à la racine, les deux pages le lisent et n'appellent plus Supabase ; le retirer rend le site à sa base.
+
+Les deux sortent d'une seule commande, qui lit la base avec la clé publique :
+
+```bash
+python sauvegarde.py
+```
+
+Le projet Supabase peut rester en pause : le site n'en a plus besoin.

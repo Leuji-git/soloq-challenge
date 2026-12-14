@@ -1,0 +1,70 @@
+La sauvegarde du challenge, figee le 14 decembre 2026.
+
+Un fichier par table de la base, une ligne de la base par ligne de
+fichier. Le texte de chaque ligne est celui que la base a renvoye, au
+caractere pres : rien n'a ete relu puis reecrit. manifeste.json donne
+le nombre de lignes de chaque table.
+
+Le tout a ete controle contre un comptage exact fait dans la base le
+meme jour : 29 tables, 4 071 lignes, aucun ecart.
+
+
+-------------------------------------------------------------------
+Pour la refaire
+
+    python sauvegarde.py
+
+Le script lit avec la cle publique de config.js, comme un visiteur.
+Il reecrit aussi archive.json a la racine : c'est le fichier que le
+site lit a la place de la base. Il faut que le projet Supabase soit
+reveille ; en pause, son adresse n'existe meme plus.
+
+
+-------------------------------------------------------------------
+Les deux tables qu'il ne peut pas lire
+
+bataille_duels et bourse_faillites n'ont volontairement aucune policy
+de lecture. Les interroger avec la cle publique rend une liste vide,
+SANS erreur. Elles sortent donc du SQL Editor, une requete chacune :
+
+    select coalesce(jsonb_agg(to_jsonb(d) order by d.id), '[]'::jsonb)::text
+      from public.bataille_duels d;
+
+    select coalesce(jsonb_agg(to_jsonb(f) order by f.code), '[]'::jsonb)::text
+      from public.bourse_faillites f;
+
+Le resultat se colle tel quel dans bataille_duels.json et
+bourse_faillites.json. Le script s'en sert et ne les ecrase pas.
+
+Pour recompter toutes les tables d'un coup, toujours dans le SQL
+Editor :
+
+    select c.relname, (xpath('/row/n/text()', query_to_xml(format(
+             'select count(*) as n from public.%I', c.relname),
+             false, true, '')))[1]::text::int as lignes
+      from pg_class c join pg_namespace n on n.oid = c.relnamespace
+     where n.nspname = 'public' and c.relkind = 'r'
+     order by c.relname;
+
+
+-------------------------------------------------------------------
+Ce qui n'est pas ici, et pourquoi
+
+LES COMPTES. Le schema auth de Supabase (adresses, identites Discord)
+n'a pas ete sorti : ce depot est public. profiles.json ne porte que
+le pseudo et l'avatar, que le site montrait deja a tout le monde.
+
+L'HISTORIQUE DES COURS. bourse_tick ne garde que les 2 000 derniers
+creneaux, soit une semaine. Le marche a tourne une derniere fois le
+14 novembre, trois semaines apres la fin du challenge : ce passage a
+efface tout ce qui precedait. Il reste 24 bougies par societe, toutes
+de ce jour-la, entre 10 h 05 et 12 h UTC. Les courbes des trois
+semaines de jeu n'etaient deja plus dans la base.
+
+Ce qui compte pour le resultat est intact : les 767 parties relevees
+(835 lignes avec les achats et les effets d'objets), le journal d'or
+complet (1 106 lignes, du 4 au 23 octobre), les objets, les coffres,
+les positions et les ventes a decouvert.
+
+LES DUELS DE L'ULTIME BATAILLE. La table etait vide dans la base. Les
+inscrits et les 82 champions du tirage y sont, pas les affiches.

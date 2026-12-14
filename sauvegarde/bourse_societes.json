@@ -1,0 +1,12 @@
+[
+{"code":"BIL","nom":"Bilgewater Fret","secteur":"Transport","risque":"speculative","lien":null,"prix_base":78,"derive":0.00000000000000031391191226851129692165298119848403532406263331649331430288201542939686034331105462176878544234664871212256889685072222035841864374688857226914995996224002957311345760667603205459088707681571185540964919803904,"actif":true,"sort":7},
+{"code":"DEM","nom":"Demacia Acier","secteur":"Industrie","risque":"prudente","lien":"a","prix_base":212,"derive":-0.000129354180844526086976461168191488,"actif":true,"sort":3},
+{"code":"FRE","nom":"Freljord Énergie","secteur":"Énergie","risque":"equilibree","lien":"b","prix_base":121,"derive":-0.005937542656473976,"actif":true,"sort":6},
+{"code":"ION","nom":"Ionia Jardins","secteur":"Agroalimentaire","risque":"prudente","lien":null,"prix_base":134,"derive":0.000176414683513400696404193555035744256,"actif":true,"sort":5},
+{"code":"IXT","nom":"Ixtal Botanique","secteur":"Pharmacie","risque":"equilibree","lien":"b","prix_base":109,"derive":-0.0000084654037412779342998635622172683714009064321441410842624,"actif":true,"sort":10},
+{"code":"NOX","nom":"Noxus Armement","secteur":"Armement","risque":"equilibree","lien":"b","prix_base":158,"derive":0.0000040216608953481561671107405674333305440200977123404338246946127872,"actif":true,"sort":4},
+{"code":"PLT","nom":"Piltover Tech","secteur":"Technologie","risque":"speculative","lien":"a","prix_base":184,"derive":0.000000652393580230860076528026424371340483772310257607614155158432175977563846344704,"actif":true,"sort":1},
+{"code":"SHU","nom":"Shurima Mines","secteur":"Minier","risque":"equilibree","lien":"a","prix_base":167,"derive":-0.0000002259467152451094321872892842025984561913913435582431670986814128110616983157866496,"actif":true,"sort":8},
+{"code":"TRG","nom":"Targon Observatoire","secteur":"Recherche","risque":"prudente","lien":null,"prix_base":243,"derive":-0.0000223753610171718345537691576348824795922665324412928,"actif":true,"sort":9},
+{"code":"ZAU","nom":"Zaun Chimie","secteur":"Chimie","risque":"speculative","lien":"b","prix_base":96,"derive":0.000000000000000970921206846959752752490994468498199838509435707071744578929794250371947095431277768262983870689688046085004022801321703046704011836655901174858160443947561850390060716187613262831277484271080290209255915520,"actif":true,"sort":2}
+]

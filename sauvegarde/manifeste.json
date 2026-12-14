@@ -1,0 +1,41 @@
+{
+  "fige_le": "2026-12-14T16:42:27+00:00",
+  "source": "https://krdohsbydwvuyoegbsub.supabase.co",
+  "lignes": {
+    "challenge": 1,
+    "profiles": 12,
+    "players": 12,
+    "games": 835,
+    "rank_snapshots": 12,
+    "rank_syncs": 1,
+    "sync_state": 1,
+    "pending_bets": 0,
+    "items": 17,
+    "player_items": 617,
+    "player_boxes": 495,
+    "item_locks_log": 377,
+    "gold_ledger": 1106,
+    "live_games": 1,
+    "team_boosts": 0,
+    "bourse_societes": 10,
+    "bourse_cours": 240,
+    "bourse_etat": 1,
+    "bourse_positions": 15,
+    "bourse_shorts": 6,
+    "bourse_opa": 5,
+    "bourse_depeches": 200,
+    "bataille": 1,
+    "bataille_inscrits": 7,
+    "bataille_champions": 82,
+    "rewind": 1,
+    "rewind_categories": 13,
+    "bourse_resume": 1,
+    "bourse_etats": 10,
+    "bataille_duels_vue": 0
+  },
+  "par_sql_editor": {
+    "bataille_duels": 0,
+    "bourse_faillites": 3
+  },
+  "manquantes": []
+}
